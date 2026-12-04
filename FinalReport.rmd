@@ -63,10 +63,23 @@ The shown in the barchart above, female patients that took drug appear to have a
 
 <!--Numerical results go here. Use the numerical results to describe the patterns if any that exist in the data as focused toward the research question!-->
 
+```{r}
+table1 <- xtabs(~treatment + infected, data=femaleData)
+rowPerc(table1)
+colPerc(table1)
+```
+From the table above, out of 100 patients from the drug control, group 59 of them contracted aids opposed to only 41 of 100 paitents from the placebo control group.
 ## Inferential Results
 
 <!--State hypothesis clearly.  Make sure your discussion of the inferential test covers all the aspects that the test output produces, such as test statistic, p-value etc.  Make a decision about the null hypothesis, explain the assumptions on which the selected test/procedure was based, and why the chosen procedure satisfys the assumptions and is appropriate to answer the research question!-->
 
+```{r}
+chisq.test(table1)
+chisqtestGC(table1)
+fisher.test(table1)
+```
+
+The p-value is .00007 therefore we have failed to reject the null hypothesis and conclude there is a difference in results of aids contraction between female patients who took the drug and a placebo.
 
 # Discussion and Conclusion
 
