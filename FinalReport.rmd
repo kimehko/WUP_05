@@ -12,6 +12,12 @@ triUmp <-read.csv(file="triUmpsal.csv",header=TRUE)
 ```
 
 # Introduction
+A new  preventative aides drug (triUmpsal) is under test in clinical trials. Consider only the females, does this drug seem effective?  Hint - use dplyr to obtain that subpopulation with the filter command.
+
+The question is whether the drug triUmpsal appears to make a difference when compared with a placebo.Focusing mainly on female participants in the clinical trial. By comparing the infection outcomes of females who received triUmpsal with those who received a placebo.to find out if the relationships between the treatment received and the likelihood of becoming infected. And to determine if the data provides evidence that triUmpsal may be an effective preventative treatment for females.
+
+$H_0$ there is No, relationship between treatment either triumpsal or placebo and infection satus among female participants.  
+$H_A$ There is a relationship between treatment either triUmpsal or placebo and infection status among females participants.  
 
 <!--In this section you explain what you are trying to show.  Where did the data come from?  What is the research or other question you are trying to answer?.  If you skimp in this section expect to be marked down in your grade. Paint a picture of the project a couple of paragraphs is expected!-->
 
